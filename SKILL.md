@@ -36,7 +36,7 @@ Every generated page includes:
 - **Quality assurance** — screenshot validation to ensure proper rendering
 
 After generating HTML, this skill **automatically calls the ui-publisher skill** to upload
-the page to DevRev and return a shareable viewer URL. The artifact viewer provides the
+the page to Platform and return a shareable viewer URL. The artifact viewer provides the
 pin-to-nav functionality, not the generated HTML itself.
 
 ## When to Use
@@ -918,7 +918,7 @@ If you need to display user-provided content in generated pages, always use:
 ### v2.0.0 (2026-04-07)
 - **BREAKING**: Removed pin functionality from computer-shell.js
   - Pin button no longer appears in generated HTML headers
-  - PAT authentication and DevRev API integration removed from shell
+  - PAT authentication and Platform API integration removed from shell
   - Pinning now happens exclusively in the artifact viewer (ui-publisher)
 - Simplified Computer Shell to focus on: header, footer, dark mode toggle
 - Updated all documentation to clarify pinning workflow
